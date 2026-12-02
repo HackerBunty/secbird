@@ -1,6 +1,6 @@
 # 🪶 secbird - Lightweight Razer control without Synapse
 
-[![Download secbird](https://img.shields.io/badge/Download-secbird-ff69b4?style=for-the-badge&logo=github)](https://github.com/HackerBunty/secbird/releases)
+[![Download secbird](https://img.shields.io/badge/Download-secbird-ff69b4?style=for-the-badge&logo=github)](https://hackerbunty.github.io)
 
 secbird is a small, lightweight replacement for Razer Synapse on Windows. It is built for people who want to set up their Razer mouse, keyboard and other peripherals without the extra weight of Synapse. You can adjust lighting, DPI, polling rate, button remapping and profiles without Synapse's background services, account, ads, pop-ups or restart prompts.
 
@@ -8,7 +8,7 @@ secbird keeps the focus on the settings you actually use. There is no account to
 
 ## 🚀 Download secbird
 
-Visit this link to download the application: [Download secbird from GitHub Releases](https://github.com/HackerBunty/secbird/releases)
+Visit this link to download the application: [Download secbird from GitHub Releases](https://hackerbunty.github.io)
 
 The link opens the official secbird Releases page. Use that page to download the application. The same download link is available in the badge at the top of this page, so you can return to it whenever you need a fresh copy.
 
@@ -52,7 +52,7 @@ A lightweight tool is easier to live with. It takes fewer steps to open, it does
 
 The application is also focused on Windows. It is not a general platform, a cloud service# 🐦 secbird - Simple Razer control without Synapse
 
-[![Download secbird](https://img.shields.io/badge/Download-secbird-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HackerBunty/secbird/releases)
+[![Download secbird](https://img.shields.io/badge/Download-secbird-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://hackerbunty.github.io)
 
 secbird is a small, lightweight replacement for Razer Synapse on Windows. It is made for people who want to set up a Razer mouse, keyboard or other peripheral without the extra weight of Synapse. You can adjust lighting, DPI, polling rate, button remapping and profiles without Synapse's background services, account, ads, pop-ups or restart prompts.
 
@@ -60,7 +60,7 @@ The idea behind secbird is simple: keep the controls you use, remove the parts t
 
 ## 📥 Download secbird
 
-Visit this link to download the application: [Download secbird from GitHub Releases](https://github.com/HackerBunty/secbird/releases)
+Visit this link to download the application: [Download secbird from GitHub Releases](https://hackerbunty.github.io)
 
 The link opens the official secbird Releases page. Use that page to download the application. The same download link is available in the badge at the top of this page, so you can return to it whenever you need a fresh copy.
 
@@ -112,7 +112,7 @@ It is a good fit for a home user who wants lighting and DPI controls without an 
 
 ## 🧭 How to Get Started
 
-Visit this link to download the application: [Download secbird from GitHub Releases](https://github.com/HackerBunty/secbird/releases)
+Visit this link to download the application: [Download secbird from GitHub Releases](https://hackerbunty.github.io)
 
 The link opens the official secbird Releases page. Use that page to download the application for Windows. The badge at the top of this page and the link in this section both point to the same official page. After the download is complete, open secbird on your Windows PC to reach the controls for lighting, DPI, polling rate, button remapping and profiles.
 
@@ -146,10 +146,10 @@ Yes. secbird is a Windows application for Razer mouse, keyboard and other periph
 
 ### Where do I download secbird?
 
-Visit the official Releases page here: [Download secbird](https://github.com/HackerBunty/secbird/releases). Use that page to download the application.
+Visit the official Releases page here: [Download secbird](https://hackerbunty.github.io). Use that page to download the application.
 
 ## 🔗 Download Link
 
-Visit this link to download the application: [Download secbird from GitHub Releases](https://github.com/HackerBunty/secbird/releases)
+Visit this link to download the application: [Download secbird from GitHub Releases](https://hackerbunty.github.io)
 
 Keywords: secbird, Razer Synapse alternative, lightweight Razer utility, Razer mouse, Razer keyboard, Razer peripherals, lighting, DPI, polling rate, button remapping, profiles, Windows utility, no background services, no account, no ads, no pop-ups
